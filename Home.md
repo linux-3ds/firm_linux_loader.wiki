@@ -4,9 +4,8 @@
 
 ```sh
 $ sudo apt install gcc-arm-none-eabi binutils-arm-none-eabi
+$ pip3 install -U git+https://github.com/TuxSH/firmtool.git
 ```
-
-TODO: instructions for https://github.com/TuxSH/firmtool
 
 ### Fetch sources
 
