@@ -37,4 +37,18 @@ $ /opt/devkitpro/devkitARM/bin/arm-none-eabi-gcc --version
 $ git clone https://github.com/linux-3ds/firm_linux_loader.git
 ```
 
-TODO
+### Build
+
+```sh
+$ PATH=/opt/devkitpro/devkitARM/bin:$PATH DEVKITARM=/opt/devkitpro/devkitARM make
+```
+
+### Put on SD Card
+
+Place `firm_linux_loader.firm` on the sdcard under `luma/payloads/`.
+
+example:
+
+```
+$ cp firm_linux_loader.firm /media/nick/6332-3234/luma/payloads/.
+```
