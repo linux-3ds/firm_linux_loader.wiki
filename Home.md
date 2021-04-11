@@ -23,7 +23,7 @@ $ CC=arm-none-eabi-gcc make
 
 ### Put on SD Card
 
-Place `firm_linux_loader.firm` on the sdcard under `luma/payloads/`.
+Place `firm_linux_loader.firm` on the sdcard under `luma/payloads/`, or whereever your bootloader expects to be able to find binaries.
 
 example:
 
