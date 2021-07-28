@@ -5,7 +5,7 @@
 ### Install dependencies
 
 ```sh
-$ sudo apt install gcc-arm-none-eabi binutils-arm-none-eabi
+$ sudo apt install gcc-arm-none-eabi binutils-arm-none-eabi python3-pip
 $ pip3 install -U git+https://github.com/TuxSH/firmtool.git
 ```
 
@@ -23,7 +23,7 @@ $ CC=arm-none-eabi-gcc make
 
 ### Put on SD Card
 
-Place `firm_linux_loader.firm` on the sdcard under `luma/payloads/`, or whereever your bootloader expects to be able to find binaries.
+Place `firm_linux_loader.firm` on the sdcard under `luma/payloads/`, or wherever your bootloader expects to be able to find binaries.
 
 example:
 
